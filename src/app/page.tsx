@@ -294,7 +294,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="border border-[#58a6ff] rounded-lg p-4 bg-[#58a6ff]/5">
+      <div className="border border-gray-800 rounded-lg p-4">
         <div className="text-[#58a6ff] font-mono mb-2">
           PHASE 5
         </div>
@@ -304,11 +304,51 @@ export default function Home() {
         </div>
 
         <div className="text-gray-400 mt-2">
-          Dev-Ops-07 Application Delivery Platform
+          Dev-Ops-07 KrakkenOS Universal Asset Operations Platform
           <br />
           Dev-Ops-08 Multi-OS Hybrid Data Resilience & Preventive Disaster Recovery Platform
           <br />
           Dev-Ops-09 Security Station Deployment Platform
+        </div>
+      </div>
+
+      <div className="border border-gray-800 rounded-lg p-4">
+        <div className="text-[#58a6ff] font-mono mb-2">
+          PHASE 6
+        </div>
+
+        <div className="font-semibold">
+          Cloud Native Delivery & GitOps
+        </div>
+
+        <div className="text-gray-400 mt-2">
+          Dev-Ops-10 Kubernetes Platform Engineering & Operations Platform
+          <br />
+          Dev-Ops-10.5 CI/CD Platform
+          <br />
+          Dev-Ops-11 Source Control & Modernized Delivery Automation Platform
+          <br />
+          Dev-Ops-12 GitOps & Configuration Management Platform
+        </div>
+      </div>
+
+      <div className="border border-[#58a6ff] rounded-lg p-4 bg-[#58a6ff]/5">
+        <div className="text-[#58a6ff] font-mono mb-2">
+          PHASE 7
+        </div>
+
+        <div className="font-semibold">
+          Enterprise Operations & Intelligence
+        </div>
+
+        <div className="text-gray-400 mt-2">
+          Dev-Ops-13 Platform Resilience & Recovery Orchestration Platform
+          <br />
+          Dev-Ops-13.5 Unified Telemetry & Observability Platform
+          <br />
+          Dev-Ops-14 AIOps & RAG Remediation Platform (In Progress)
+          <br />
+          Dev-Ops-15 Enterprise Identity & Administration Platform
         </div>
       </div>
       <div className="border border-gray-800 rounded-lg p-4">
@@ -575,6 +615,90 @@ export default function Home() {
     </div>
   </div>
 </a>
+
+<a
+  href="https://github.com/luisorlandosolis/dev-ops-13-platform-resilience-recovery-orchestration-platform-Public"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="block"
+>
+  <div className="border border-gray-800 rounded-lg p-4 hover:border-[#58a6ff] transition duration-200">
+    <div className="text-[#58a6ff] font-mono mb-2">
+      DEV-OPS-13
+    </div>
+
+    <div className="font-semibold">
+      Platform Resilience & Recovery Orchestration Platform
+    </div>
+
+    <div className="text-sm text-gray-500 mt-2">
+      Backup & Recovery Orchestration • Automated Failover • DR Validation
+    </div>
+  </div>
+</a>
+
+<a
+  href="https://github.com/luisorlandosolis/dev-ops-13.5-unified-telemetry-observability-platform"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="block"
+>
+  <div className="border border-gray-800 rounded-lg p-4 hover:border-[#58a6ff] transition duration-200">
+    <div className="text-[#58a6ff] font-mono mb-2">
+      DEV-OPS-13.5
+    </div>
+
+    <div className="font-semibold">
+      Unified Telemetry & Observability Platform
+    </div>
+
+    <div className="text-sm text-gray-500 mt-2">
+      Unified Telemetry • Metrics Aggregation • Centralized Logging • Dashboards
+    </div>
+  </div>
+</a>
+
+<a
+  href="https://github.com/luisorlandosolis/dev-ops-14-aiops-rag-remediation-platform"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="block"
+>
+  <div className="border border-gray-800 rounded-lg p-4 hover:border-[#58a6ff] transition duration-200">
+    <div className="text-[#58a6ff] font-mono mb-2">
+      DEV-OPS-14 • IN PROGRESS
+    </div>
+
+    <div className="font-semibold">
+      AIOps & RAG Remediation Platform
+    </div>
+
+    <div className="text-sm text-gray-500 mt-2">
+      Incident Triage • RAG Runbook Reasoning • Drift Diagnosis • Verified Remediation
+    </div>
+  </div>
+</a>
+
+<a
+  href="https://github.com/luisorlandosolis/dev-ops-15-enterprise-identity-administration-platform"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="block"
+>
+  <div className="border border-gray-800 rounded-lg p-4 hover:border-[#58a6ff] transition duration-200">
+    <div className="text-[#58a6ff] font-mono mb-2">
+      DEV-OPS-15
+    </div>
+
+    <div className="font-semibold">
+      Enterprise Identity & Administration Platform
+    </div>
+
+    <div className="text-sm text-gray-500 mt-2">
+      Identity Lifecycle • Active Directory Governance • RBAC • Privileged Administration
+    </div>
+  </div>
+</a>
     </div>
   </div>
 )}
@@ -703,10 +827,16 @@ mindmap
     Delivery Platforms
       GitHub
       GitHub Actions
+      Actions Runner Controller
       GitOps
+      ArgoCD
       Artifact Management
-      Planned
-        ArgoCD
+
+    Enterprise Operations & Intelligence
+      Platform Resilience Orchestration
+      Unified Telemetry
+      AIOps & RAG Remediation
+      Enterprise Identity & Governance
 
     Production Platforms
       Secure Remote Operations Platform
@@ -714,6 +844,7 @@ mindmap
       Application Delivery Platform
       Multi-OS Hybrid Data Resilience Platform
       Security Station Deployment Platform
+      Source Control & Modernized Delivery Platform
 
     Community
       Jamf Nation
@@ -729,11 +860,11 @@ mindmap
   <div className="text-gray-400">
     Platform Engineering
     <br />
-    Infrastructure Automation
+    AIOps & RAG Remediation
     <br />
     Site Reliability Engineering
     <br />
-    Operational Resilience
+    Enterprise Identity & Governance
   </div>
 </div>
 <div>
